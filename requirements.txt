@@ -1,0 +1,11 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+minio==7.2.9
+python-multipart==0.0.9
+pydantic-settings==2.5.2
+pytest==8.3.3
+httpx==0.27.2
+PyMuPDF
+python-docx
+google-genai
+chromadb

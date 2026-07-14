@@ -1,0 +1,1175 @@
+Building an AI Agent with 
+Agentstudio Activities 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+3 
+ 
+Table of Contents 
+ 
+About the Activities 
+4 
+Activity 1: Build an Integration Tool for an AI Agent 
+5 
+Setting up the Agentstudio Folder in Integration 
+6 
+Create an Integration Tool for Notification in Agentstudio 
+8 
+Activity 2: Build API Tools for an AI Agent 
+19 
+Building the Get Rental Car Data API Tool 
+20 
+Building the People Query API Tool 
+25 
+Activity 3: Building an AI Agent 
+30 
+Setting up your Agent’s Profile 
+31 
+Setting up your Agent’s Tasks 
+37 
+Setting up your Agent’s Guardrails 
+50 
+Activities Wrap-Up 
+54 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+4 
+ 
+About the Activities  
+To complete the Activities, log into the Boomi Platform with your Training 
+Account, then proceed with the instructions. We recommend completing the 
+activities in order as they build on each other.  
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+5 
+ 
+ 
+Activity 1: Build an Integration 
+Tool for an AI Agent 
+ 
+Your fictional company, MotoLend, wants to improve their car rental process for both 
+employees and customers. Your job is to create an agent where employees can 
+query the rental system directly to identify gaps between car inventory and demand. 
+This activity provides instructions for three tools you can connect to your agent to 
+provide data and send notifications.      
+      
+Unlike our other training courses, there is no correct way to complete this activity. 
+One advantage of Agentstudio is flexibility—you can achieve the same result in many 
+ways. The steps provided are a suggestion, and you're encouraged to experiment 
+with the instructions! 
+ 
+In this activity, you will complete the following: 
+● Setting up the Agentstudio Folder in Integration 
+● Create an Integration Tool for Notification in Agentstudio 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+6 
+ 
+Setting up the Agentstudio Folder in Integration 
+ 
+First, we will set up a folder and download an Integration process so that your agent 
+can send an email later in the activity.  
+ 
+1. 
+Log in to your platform account and navigate to the Integration Service's 
+Build page. 
+ 
+ 
+ 
+2. Create a folder for Agentstudio Processes within any folder that you can 
+locate later.  
+ 
+Note: Unsure how to create a folder? Check out Create a Folder. 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+7 
+ 
+3. Install the Send Notifications process from the Process Library into the 
+Agentstudio Process folder you just created.  
+ 
+Note: Unsure how to Install a Process from the Process Library? Check out 
+Install a Process from the Process Library. 
+ 
+4. Package and deploy the integration process you downloaded from the 
+Process Library in your Test environment. 
+ 
+ 
+ 
+Note: Not sure how to Package and Deploy? Check out How to Package and 
+Deploy a Process. 
+ 
+5. Verify the Send Notifications integration process is deployed to your account. 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+8 
+ 
+Create an Integration Tool for Notification in Agentstudio 
+ 
+1. 
+Select the Agentstudio Icon in the top right.  
+ 
+ 
+ 
+Note: This will open in a new window.   
+ 
+2. If this is your first time accessing Agentstudio, it may look like this: 
+ 
+ 
+ 
+3. Select Get Started. 
+4. Accept the Terms and Conditions.  
+ 
+Note: Make sure to use the same account throughout your work for Integration and 
+Agentstudio. 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+9 
+ 
+5. Select Agent Designer from the left navigation. 
+ 
+ 
+ 
+6. Select the Tools tab.  
+7. Select the Integration Tool. 
+8. Select Add Tool. 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+10 
+ 
+9. Enter the following:  
+● Tool Name: Email Notifications  
+● Description: Send messages regarding rental car availability.  
+ 
+ 
+ 
+10. Select Add Input Parameter.  
+ 
+ 
+ 
+Note: The parameters allow you to pass information from the agent to the tool to 
+the Integration process. 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+11 
+ 
+11. Create the first parameter. Enter the following: 
+Name: EMAIL_TO 
+Description: The email address which receives notifications 
+Type: String 
+Required: On 
+ 
+Note: The name you assign here will be used in the instructions to the agent. 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+12 
+ 
+12. Add a second parameter for the body of the email message.  
+13. Select Add Input Parameter.  
+ 
+14. Enter the following: 
+Name: MESSAGE 
+Description: Message body for email notifications 
+Type: String 
+Required: On 
+15. Select Add Input Parameter.  
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+13 
+ 
+16. These two Input Parameters are all you need.  
+ 
+Note: You may need to scroll to view all your parameters.  
+ 
+17. Select Save and Continue. 
+ 
+ 
+ 
+18. The next section allows you to specify your Environment and your Runtime 
+(which may have the same name). Your Runtime name will likely be titled Test 
+Training Cloud.  
+ 
+Note: You set up a Runtime and Environment in Integration Essentials. Completing 
+Integration Essentials is necessary to complete these activities. 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+14 
+ 
+19. Select the Environment and Runtime.  
+ 
+ 
+ 
+ 
+20. After entering Environment and Runtime, the Process drop-down menu will 
+show any available processes. 
+21. Select Send Notifications.  
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+15 
+ 
+22. Select Save and Continue. 
+ 
+ 
+ 
+23. In the next section, configure the Dynamic Process Properties to pass these 
+inputs to your Integration.  
+ 
+ 
+Note: You also need to define these DPPs in the Build canvas of your Integration. 
+The names must match exactly, with the case included. 
+ 
+This has already been done for you in this exercise. 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+16 
+ 
+24. Select Add Dynamic Process Property. 
+ 
+ 
+Note: To learn more about Dynamic Process Properties, visit Associate Integration 
+Developer. 
+ 
+ 
+ 
+ 
+ 
+25. Again, the Name must match the name you gave to your Dynamic Process 
+Property in Integration. The drop-down value, in this case {{Email_to}} goes in 
+your agent’s instructions. 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+17 
+ 
+26. Create a second Property to pass data for the body of your email message by 
+selecting Add Dynamic Process Property.  
+27. Select Save and Continue. 
+ 
+ 
+ 
+ 
+Note: The names must match what is in your integration. In our case, 
+EMAIL_TO and MESSAGE are capitalized.  
+ 
+ 
+28. After reviewing the configuration details, select Deploy Tool. 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+18 
+ 
+29. Select Deploy. 
+ 
+30. Your tool should appear under Tools and the status should be Active. 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+19 
+ 
+ 
+Activity 2: Build API Tools for 
+an AI Agent 
+ 
+In this activity, you will complete the following: 
+● Building the Get Rental Car API Tool 
+● Building the People Query API Tool  
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+20 
+ 
+Building the Get Rental Car Data API Tool 
+This activity includes two API tools, which connect to mock data about cars and 
+people. The car dataset contains records for 20 cities in the United States, with five 
+categories of cars in each city, and the number of cars available in each category: 
+● Economy 
+● Compact 
+● Full-size 
+● SUV 
+● Luxury 
+Some categories will have zero cars available. The people dataset contains records 
+for 100 people in various US cities. Experiment with queries to both APIs and ask the 
+agent to cross-reference the data. 
+ 
+1. 
+Select Create New Tool. 
+ 
+ 
+ 
+2. Select the API Tool. 
+3. Select Add Tool.  
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+21 
+ 
+4. Enter the following: 
+● Tool Name: Get Rental Car Data 
+● Description: Call the API that returns data for rental cars at all locations in 
+the United States.  
+5. Select Save & Continue. 
+ 
+ 
+ 
+6. Select Add Manually. 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+22 
+ 
+7. Enter the following:  
+● Endpoint Base URL: https://c01-usa-west.integrate.boomi.com 
+● Method: GET 
+● Endpoint Path: /ws/rest/get_cars 
+ 
+ 
+ 
+8. Scroll down and select Basic Authentication. 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+23 
+ 
+9. Enter the following:  
+● Username: carUser@boomitrainingparent-ALQN3P.R1T58M 
+● Password: 337d9ab7-7aab-472e-82ef-741c23d4df0e 
+ 
+ 
+ 
+10. Select Save and Continue. 
+11. Review your tool configuration and select Deploy Tool.  
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+24 
+ 
+12. Your tool should appear under Tools, and the status should be Active.  
+ 
+ 
+ 
+ 
+Note: You can’t do anything directly with this tool. To use it, you need to call the 
+tool from your agent. We will review this in Activity 3: Building an AI Agent.  
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+25 
+ 
+Building the People Query API Tool 
+The second API tool provides data about customers who rent cars from MotoLend 
+locations. The AI agent will use this data to help you cross-reference customers and 
+cars. 
+ 
+1. 
+Select Create New Tool. 
+2. Select the API Tool.  
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+26 
+ 
+3. Enter the following:  
+• 
+Name: People Query 
+• 
+Description: Query the people API to identify users affected by regional 
+issues. 
+ 
+ 
+ 
+4. You do not need to add input parameters. Select Save and Continue to move 
+to the Configurations screen, where you will add the information manually. 
+5. Select Add Manually. 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+27 
+ 
+6. Enter the following: 
+● 
+Endpoint Base URL: https://c01-usa-west.integrate.boomi.com 
+● 
+Method: GET 
+● 
+Endpoint Path: /ws/rest/people/v1/get_people/   
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+28 
+ 
+7. Scroll down and select Basic Authentication. Enter the following:  
+● Username: carUser@boomitrainingparent-ALQN3P.R1T58M 
+● Password: 337d9ab7-7aab-472e-82ef-741c23d4df0e 
+ 
+ 
+ 
+8. Select Save and Continue. 
+9. Review and select Deploy Tool. 
+10. After you review and confirm your configuration, select Deploy. 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+29 
+ 
+11. The People Query tool is now active, but you will need to link it to your 
+MotoLend agent to test it. We will do this in Activity 3: Building an AI Agent.  
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+30 
+ 
+ 
+Activity 3: Building an AI 
+Agent 
+ 
+In this activity, you will complete the following: 
+● Setting up your Agent’s Profile 
+● Setting up your Agent’s Tasks 
+● Setting up your Agent’s Guardrails 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+31 
+ 
+Setting up your Agent’s Profile 
+1. 
+Select Agent Designer from the left navigation. 
+ 
+ 
+ 
+2. Select the Agents tab, if not already selected.  
+3. The Agent Designer gives you multiple starting options. 
+4. Select the option to Build with AI. 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+32 
+ 
+5. You can try the following scenario by manually adding all the information, but 
+we recommend letting AI provide the defaults. By using Build with AI, you can 
+see the full capabilities of Agent Designer. 
+  
+ 
+Note: Exploring various prompts at one's discretion using the Build with AI option is 
+suggested.  
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+33 
+ 
+6. Enter the following Goal:  
+● I would like this agent to manage information about rental cars at rental 
+locations, check the car availability and send relevant messages to 
+customers and employees. 
+7. Select Start Building.  
+ 
+ 
+ 
+Note: By using the Build with AI option, you may get slightly different results than 
+the ones pictured below. That’s fine – there are multiple ways to achieve the goals 
+of this activity. 
+ 
+ 
+8. Edit the Basic information to state the following:  
+● Basic Information: Manage information about rental cars at rental 
+locations, check availability of cars and send relevant messages to 
+customers and employees.  
+9. Select Save.  
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+34 
+ 
+10. The system-generated name for your agent may not be what you want–feel 
+free to change it. If you want to match this activity, change it to MotoLend 
+Agent. 
+ 
+ 
+ 
+11. Under Model Configuration, select Standard and toggle Extended Thinking on. 
+Ensure that Conversational is selected for the Agent Mode.  
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+35 
+ 
+12. Next, look at the default values generated for your agent’s personality.  
+ 
+● Creativity - Controls response diversity and originality 
+● Engagement - Influences response detail and elaboration 
+● Decisiveness - Balances between deterministic and exploratory outputs 
+● Confidence - Affects precision and brevity 
+● Clarity - Controls focus and precision 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+36 
+ 
+13. Next, look at the values generated for your agent’s voice. 
+  
+● Professional - Courteous, concise, respectful, objective, and solution-oriented 
+● Friendly - Casual, warm, engaging, and enthusiastic 
+● Instructional - Detailed, logical, direct, supportive, and objective 
+● Playful - Lighthearted, engaging, casual, encouraging, and fun 
+ 
+ 
+Note: You may change the voice to better fit the voice and tone of your agent. 
+ 
+ 
+14. Review the Conversation Starters. These starter prompts display as clickable 
+buttons on the agent’s main conversation page so users can quickly get 
+started. Your Conversation Starters may differ from what is displayed below.
+ 
+15. Select Save and Continue.  
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+37 
+ 
+Setting up your Agent’s Tasks 
+ 
+Edit task and add the API Check Vehicle Availability Tool  
+1. Move to the next tab to review the Tasks. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Note: Due to the fact that AI agents do not operate deterministically, and that their 
+models change and evolve, results WILL vary. 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+38 
+ 
+2. Select Edit for the first task, Check Vehicle Availability.  
+3. Edit the task to say the following: 
+Name: Check Car Availability 
+Description: Verify available rental cars at specific locations 
+Instructions: Query the rental car inventory system for current vehicle 
+availability. Filter results based on user's location and date preferences. 
+Present available car options with details 
+4. Select Save. 
+ 
+ 
+ 
+ 
+Note: Again, the instructions presented to you may not look exactly like the ones 
+below. The key goal you need to accomplish is to make sure there is at least one 
+instruction that tells the agent to query the Rental Car Data tool. 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+39 
+ 
+ 
+5. In the Check Car Availability task, select Manage Tools. 
+ 
+ 
+ 
+6. Select + Add New Tool. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+40 
+ 
+7. Enter ‘get rental car data’ in the search field and select the checkmark beside 
+the Get Rental Car Data tool. Select Add Tool. 
+ 
+ 
+8. Select Save. 
+9. In the tasks window make sure to select Save before testing your agent. 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+41 
+ 
+10. Next, select Test Agent to test your agent, if it's not already selected. 
+ 
+ 
+ 
+11. Ask something like the following:  
+● How many cars are available in Denver right now?  
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+42 
+ 
+12. The result should look something like the following image. This means that our 
+agent is talking to our tool.  
+ 
+ 
+ 
+ 
+ 
+Note: If your agent isn't responding as expected, double-check your tools to ensure 
+they're configured correctly and assigned to the right tasks. Make sure you have 
+saved your configuration. 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+43 
+ 
+13. View the agent's trace steps to see how it retrieved the information.  
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+44 
+ 
+Edit task and add People Query Tool  
+ 
+You will add a second task to your agent to gather a list of customers who may need 
+to be notified. 
+ 
+1. Select Edit in the second task in your draft agent. It may be labeled Process 
+Rental Reservation Task – or you may add a new task for the People Query 
+tool. Either approach will work. 
+ 
+2. Edit the task to say the following: 
+Name: Identify customers with issue renting cars  
+Description: Identify locations with no cars and gather information about 
+customers who are affected. 
+Instructions:  
+Create a list of all locations where there are car types with no cars available to 
+rent. Use the People query tool to find people in the locations with unavailable 
+car types 
+3. Select Save. 
+ 
+ 
+ 
+Note: You will have a task that addresses reservation processing. Mine is called 
+“Process Rental Reservation”, but yours may be different.  
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+45 
+ 
+4. Under Tasks, select the Identify customers with issue renting cars task and 
+select Manage Tools. 
+ 
+ 
+5. Select + Add New Tool. 
+ 
+ 
+6. Enter ‘people’ in the search field and select the checkmark beside the People 
+Query tool. Select Add Tool. 
+ 
+ 
+7. Select Save. 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+46 
+ 
+8. In the tasks window make sure to select Save before testing your agent. 
+ 
+ 
+ 
+ 
+9. In the chat window ask the following:  
+• 
+Are there any economy cars available in Denver? 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+47 
+ 
+10. The result should look something like the following image. This means that our 
+agent is talking to our tool.  
+ 
+ 
+ 
+ 
+ 
+Note:   You may need to test different prompts to see how the agent responds. 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+48 
+ 
+Edit Send Notification Task and add Integration Query Tool 
+1. 
+Select Edit in the Send Notification task. If you do not have a Task called Send 
+Notification, you can create one. 
+2. Edit the task to say the following: 
+• 
+Name: Send Notification 
+• 
+Description: Communicate rental updates to customers and employees 
+• 
+Instructions:  
+ 
+The body of the message should be passed to the input parameter 
+{{Message}} of the Email Notifications tool 
+ 
+Prompt the user for the email address to receive the message, and pass the 
+email address to the input parameter {{Email_to}} of the Send Notification 
+tool. Do not attempt to send email without prompting. 
+3. Select Save.  
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+49 
+ 
+ 
+4. Select Manage Tools. 
+5. Select +Add New Tool. 
+6. Enter ‘Email’ in the search field and select the checkmark beside the Email 
+Notification tool. Select Add Tool.  
+7. Select Save. 
+8. Next, test your agent by selecting Test Agent. 
+9. Ask something like the following:  
+● How many cars are available in Utah? Format this data into an email and 
+send it to example@gmail.com (enter your email).  
+10. The result should look something like the following image. This means that our 
+agent is talking to our tool.  
+ 
+ 
+ 
+11. After you save this tool, you have finished configuring your tasks and 
+move to the third section of the agent, which is guardrails. 
+ 
+ 
+Note:   If you have multiple notification tasks, you can combine them. 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+50 
+ 
+Setting up your Agent’s Guardrails 
+1. 
+Select Guardrails.  
+ 
+ 
+2. You can create guardrails as denied topics, word filters, and custom regex 
+patterns. 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+51 
+ 
+3. Under Guardrails, select Edit Denied Topics. Our agent has the following entry 
+for the Rental Policy Compliance Denied Topic.  
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+52 
+ 
+4. If you ask the agent to rent a car for illegal purposes, it blocks the query. The 
+agent has context in its model even if you don't spell out every possible 
+violation.  
+ 
+ 
+5. The second option is to specify words that will be flagged, to stop the agent 
+from acting upon the query. 
+ 
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+53 
+ 
+6. Finally, you can define a regular expression (regex) as part of a guardrail. In 
+this case, the agent will refuse to provide sensitive information such as credit 
+card numbers. 
+ 
+ 
+Note: You can add a custom regex like this example that works for some credit 
+cards: b(?:\d{3}-\d{2}-\d{4}|\d{9}|(?:\d{4}[ -]?){3}\d{4}|\d{15,16})\b 
+ 
+ 
+ 
+7. Next, select the Review tab to review your agent.  
+8. Select Deploy Agent.   
+9. To interact with your agent, select Chat from the left-hand menu.  
+10. Make sure to select the MotoLend agent you just deployed in the top left-hand 
+corner.  
+ 
+Now that you have built a functioning agent, consider developing one that 
+connects with your own tools and data.  
+ 
+
+ 
+ 
+ 
+ 
+Building an AI Agent with Agentstudio v03.2026 
+54 
+ 
+Activities Wrap-Up 
+Congratulations, you completed testing your Building an AI Agent with Agentstudio 
+solution and have completed all activities.
+
+ 
+ 
+ 
+ 
+INTELLECTUAL PROPERTY 
+This software and documentation are furnished under a software license, service agreement, 
+or nondisclosure agreement; are protected by intellectual property laws; and may be used or 
+copied only in accordance with the terms of the applicable agreement or with the written 
+permission of Boomi, LP (“Boomi”). 
+EXCEPT AS SET FORTH IN THE TERMS AND CONDITIONS IN THE LICENSE AGREEMENT FOR THIS 
+PRODUCT, BOOMI (TOGETHER WITH BOOMI TOPCO, LP AND ITS DIRECT AND INDIRECT SUBSIDIARIES) 
+ASSUMES NO LIABILITY WHATSOEVER AND DISCLAIMS ANY EXPRESS, IMPLIED OR STATUTORY 
+WARRANTIES RELATING TO ITS PRODUCTS INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTY 
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. IN NO EVENT 
+SHALL BOOMI OR ITS AFFILIATES BE LIABLE FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, PUNITIVE, 
+SPECIAL OR INCIDENTAL DAMAGES (INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF 
+PROFITS, BUSINESS INTERRUPTION OR LOSS OF, DAMAGE TO, OR CORRUPTION OF DATA OR 
+INFORMATION) ARISING OUT OF THE USE OR INABILITY TO USE THIS THIS SOFTWARE AND ITS 
+DOCUMENTATION, EVEN IF PARTIES HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. The 
+contents of this document are subject to change without notice and not warranted to be error-
+free. If you find any errors, please report them to us in writing. 
+If you have any questions regarding use of this material, contact:     
+Boomi, LP 
+Attn: Legal Dept. 
+Legal-Notice@boomi.com 
+With a copy to: 
+Boomi, LP - Legal Department, 1 W Elm Street, Conshohocken, PA 19428 
+Copyrights and Trademarks 
+Copyright © 2024 Boomi, LP.  All rights reserved.  Boomi, the Boomi 'b' logo or astronaut 
+logo,  AtomSphere, Atom, Molecule, and Mashery are registered trademarks of Boomi, LP and/or 
+its affiliates in the United States and/or other countries, as are other names and marks. Other 
+marks appearing herein may be trademarks of their respective owners.
